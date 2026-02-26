@@ -1,0 +1,213 @@
+/* Global reset and body */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background: linear-gradient(to right, #6a11cb, #2575fc);
+  color: #fff;
+}
+
+/* Container for forms, tables, cards */
+.container {
+  background-color: rgba(255, 255, 255, 0.1); /* semi-transparent */
+  backdrop-filter: blur(5px);
+  padding: 30px;
+  border-radius: 12px;
+  margin: 20px auto;
+  max-width: 900px;
+}
+
+/* Headings */
+h1,h2,h3,h4,h5,h6 {
+  margin-bottom: 20px;
+}
+
+/* Buttons (glass style) */
+button, .btn-glass {
+  border-radius: 8px;
+  padding: 10px 15px;
+  font-weight: bold;
+  background-color: rgba(255, 255, 255, 0.2);
+  color: #fff;
+  border: 1px solid rgba(255,255,255,0.3);
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover, .btn-glass:hover {
+  background-color: rgba(255, 255, 255, 0.4);
+  color: #000;
+}
+
+/* Links */
+a {
+  color: #ffd700;
+  text-decoration: none;
+  transition: 0.3s;
+}
+
+a:hover {
+  color: #ffcc70;
+  text-decoration: underline;
+}
+
+/* Glassmorphism Navbar */
+.navbar-glass {
+  backdrop-filter: blur(10px);
+  background-color: rgba(255, 255, 255, 0.2);
+  box-shadow: 0 4px 30px rgba(0, 0, 0, 0.1);
+  border-radius: 12px;
+  padding: 10px 20px;
+  margin: 10px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar-glass a {
+  color: #fff;
+  font-weight: bold;
+  margin: 0 10px;
+}
+
+.navbar-glass a:hover {
+  color: #ffcc70;
+}
+
+/* Navbar logo */
+.navbar-logo {
+  font-size: 24px;
+  font-weight: bold;
+  color: #ffd700;
+}
+
+/* Optional Table Glass Effect */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background-color: rgba(255,255,255,0.1);
+  border-radius: 8px;
+  overflow: hidden;
+  color: #fff;
+}
+
+table th, table td {
+  padding: 12px 15px;
+  text-align: left;
+}
+
+table tr:nth-child(even) {
+  background-color: rgba(255,255,255,0.05);
+}
+
+table tr:hover {
+  background-color: rgba(255,255,255,0.2);
+}
+
+.footer-section {
+  background: linear-gradient(to right, #0f2027, #203a43);
+  margin-top: auto;
+}
+
+.footer-section h5 {
+  margin-bottom: 15px;
+  font-weight: 600;
+}
+
+.footer-section p {
+  margin: 5px 0;
+  font-size: 14px;
+}
+
+.footer-section i {
+  color: #0d6efd;
+}
+/* GLASS NAVBAR */
+.custom-navbar {
+  background: rgba(255, 255, 255, 0.25); /* transparent white */
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid rgba(255, 255, 255, 0.3);
+  padding: 15px 0;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+/* Brand */
+.navbar-brand {
+  color: #0d6efd !important;
+  font-size: 1.3rem;
+}
+
+/* Links */
+.nav-link {
+  color: #333 !important;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+/* Hover */
+.nav-link:hover {
+  color: #0d6efd !important;
+}
+
+/* Active */
+.nav-link.active {
+  color: #0d6efd !important;
+  font-weight: 600;
+}
+
+.doctor-card {
+  border-radius: 15px;
+  border: none;
+  transition: 0.3s;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+}
+
+.doctor-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.doctor-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 12px;
+}
+
+.doctor-img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+/* Modal Styling */
+.modal-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background: rgba(0, 0, 0, 0.6);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.modal-box {
+  background: #fff;
+  padding: 25px;
+  border-radius: 10px;
+  width: 350px;
+}
